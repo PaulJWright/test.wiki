@@ -5,7 +5,7 @@ To install and use this package, see [How to use this package](https://github.co
 
 ## Project Mission
 
-The MVP is ...
+The MVP is a minimum viable producy
 
 
 ## User Stories
