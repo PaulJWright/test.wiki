@@ -9,3 +9,7 @@ The MVP is ...
 
 
 ## User Stories
+
+### Who is the user?
+
+### What are the basic user stories?
