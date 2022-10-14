@@ -1,1 +1,3 @@
 Welcome to the test wiki!
+
+To install and use this package, see [How to use this package](https://github.com/PaulJWright/test/wiki/How-to-use-the-project)
