@@ -31,3 +31,7 @@ export 'GOOGLE_APPLICATION_CREDENTIALS'='<path_to_google_application_json>'
 ```
 
 ### Interacting with the project
+
+```
+pip install test-project
+```
